@@ -18,11 +18,11 @@ function App() {
           <span className="font-header text-2xl tracking-tighter">ANTIGRAVITY</span>
         </div>
 
-        <div className="hidden md:flex items-center gap-8 font-header text-xs tracking-widest uppercase text-muted">
+        <div className="flex items-center gap-4 md:gap-8 font-header text-[10px] md:text-xs tracking-widest uppercase text-muted">
           <button onClick={() => setActiveView('home')} className={`hover:text-accent transition-colors ${activeView === 'home' ? 'text-accent' : ''}`}>Strategy</button>
           <button onClick={() => setActiveView('configurator')} className={`hover:text-accent transition-colors ${activeView === 'configurator' ? 'text-accent' : ''}`}>3D Engine</button>
-          <a href="#" className="hover:text-accent transition-colors">Documentation</a>
-          <button className="bg-accent px-6 py-2 text-white font-bold skew-x-[-15deg] hover:bg-accent-hover transition-all shadow-red-glow">
+          <a href="#" className="hidden sm:block hover:text-accent transition-colors">Docs</a>
+          <button className="bg-accent px-4 md:px-6 py-2 text-white font-bold skew-x-[-15deg] hover:bg-accent-hover transition-all shadow-red-glow">
             <span className="inline-block skew-x-[15deg]">GO ELITE</span>
           </button>
         </div>
